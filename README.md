@@ -9,7 +9,12 @@ B.Tech ECE student at SRM Institute of Science and Technology, Ramapuram (2027; 
 ### Core ECE, embedded systems, and automation
 
 - **[AgriMind: Mobile IoT Robotic System for Paddy Monitoring](https://github.com/NakshatraSree20/AgriMind-A-Mobile-IoT-Robotic-System-for-Paddy-Monitoring)** — ESP32 prototype, sensor acquisition, UART/GPS, motor and probe control, Wi-Fi dashboard, schematic, project report, paper, photos, and demonstration videos.
-- **Schaeffler India Limited — Industrial Intern (Dec 2024)** — Exposure to PLC-based automation, sensors, relays, actuators, electrical panels, MES workflows, quality control, preventive maintenance, and automotive manufacturing.
+- **Schaeffler India Limited — Industrial Intern, Maintenance Department** — Hosur, India | 16–27 December 2024
+  - Completed a 12-day industrial internship focused on maintenance practices, production systems, and automotive manufacturing.
+  - Studied PLC fundamentals and observed how sensors, relays, actuators, and electrical control panels support automated manufacturing processes.
+  - Explored photoelectric, inductive, fork, pressure, vibration, temperature, flow, and safety sensors; gained introductory exposure to Modbus and Ethernet communication.
+  - Learned about preventive maintenance, equipment troubleshooting, safety, quality practices, and Manufacturing Execution System (MES) workflows.
+  - Studied clutch release systems, including concentric and semi-slave cylinders, planetary gear sets, and double-clutch assemblies.
 
 ### Software, programming, and applied AI
 
