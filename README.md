@@ -13,8 +13,7 @@ B.Tech ECE student at SRM Institute of Science and Technology, Ramapuram (2027; 
 
 ### Software, programming, and applied AI
 
-- **[Java practice](https://github.com/NakshatraSree20/java-practice)** — private learning repository; not public portfolio evidence.
-- **[SQL practice](https://github.com/NakshatraSree20/sql-practice)** — private SQLite practice repository; not public portfolio evidence.
+- Resume-supported programming foundation: Python, C, C++, and basic SQL. A public software project is still needed to make this track as verifiable as the embedded portfolio.
 - **Next-Gen Lane Management System** — AI-assisted driver-assistance concept exploring computer vision and sensor fusion. The resume lists Python, DeepLabV3+, Faster R-CNN, LiDAR, and V2X as explored concepts; these are not presented here as a completed software implementation. Top 7, ARAI Pune National Ideathon.
 
 ## Technical keywords
