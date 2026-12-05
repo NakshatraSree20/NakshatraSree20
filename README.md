@@ -1,5 +1,7 @@
 # Nakshatra Sree S
 
+[Portfolio](https://nakshatrasree20.github.io/portfolio/)
+
 **Electronics and Communication Engineering undergraduate | Embedded Systems | IoT | Industrial Automation**
 
 B.Tech ECE student at SRM Institute of Science and Technology, Ramapuram (expected 2027; CGPA 8.44/10). My core project work is in ESP32-based embedded systems: sensor interfacing, Embedded C firmware, GPS and UART communication, motor control, data acquisition, and monitoring dashboards. An industrial internship at Schaeffler India added practical exposure to PLC-based automation, MES workflows, preventive maintenance, quality practices, and automotive manufacturing.
