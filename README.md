@@ -1,6 +1,7 @@
 # Nakshatra Sree S
 
 [Portfolio](https://nakshatrasree20.github.io/portfolio/)
+[Portfolio repository](https://github.com/NakshatraSree20/portfolio)
 
 **Electronics and Communication Engineering undergraduate | Embedded Systems | IoT | Industrial Automation**
 
